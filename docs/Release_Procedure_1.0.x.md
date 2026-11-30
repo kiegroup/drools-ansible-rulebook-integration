@@ -53,6 +53,13 @@ If the dependent Drools branch has changed, update both:
 - `.ci/project-dependencies.yaml`
 - `.ci/jenkins/Jenkinsfile.prod.nightly`
 
+### Check post-release tasks
+
+Double-check if the post-release tasks have been done on the branch. If not, do it now.
+
+- It's fine to miss forward-porting to main
+- It's possible that Non-beta tags have not been created for previous releases, because the official release might be later than this versin update. It's okay to ignore.
+
 ## 2. Build and Test
 
 ```bash
@@ -74,6 +81,8 @@ cp drools-ansible-rulebook-integration-main/result_all.txt \
    drools-ansible-rulebook-integration-main/report/<version>/
 ```
 
+Use AI to update `drools-ansible-rulebook-integration-main/report/Summary.md` with the results of load_test_all.sh saved above.
+
 ## 3. Create Tag and Push
 
 Keep the pom.xml at SNAPSHOT and create the tag.
@@ -81,7 +90,9 @@ Keep the pom.xml at SNAPSHOT and create the tag.
 ```bash
 git tag 1.0.13-beta1
 mvn clean test
+git push origin 1.0.x
 git push origin 1.0.13-beta1
+git push upstream 1.0.x
 git push upstream 1.0.13-beta1
 ```
 
@@ -89,9 +100,16 @@ The latest commit build is available at https://github.com/kiegroup/drools-ansib
 
 Use the `drools-ansible-rulebook-integration-runtime` JAR for drools_jpy (create a PR to drools_jpy).
 
+## Run CVE fix report
+
+Run CVE Fix Report tool between the last release tag and the new release tag to see which CVEs were fixed by dependency upgrades.
+```bash
+python3 .ci/cve-fix-report/cve_fix_report.py 1.0.12-beta1 1.0.13-beta1
+```
+
 ## 5. PNC Build
 
-Pass the tag to the PNC build. PNC performs the release build from the tagged source. This becomes the official EDA release.
+Pass the tag to the PNC build with the CVE fix report. PNC performs the release build from the tagged source. This becomes the official EDA release.
 
 Post-release tasks other than the non-beta tag can proceed in parallel with the PNC build.
 
@@ -110,7 +128,7 @@ Alternatively, skip the version entirely and advance to the next patch (e.g. 1.0
 
 ### Create non-beta tag
 
-Create a final release tag on the same commit as the beta tag used for the release (e.g. 1.0.13-beta1). This must wait until the PNC build succeeds.
+Create a final release tag on the same commit as the beta tag used for the release (e.g. 1.0.13-beta1). This must wait until the official release.
 
 ```bash
 git tag 1.0.13 1.0.13-beta1
