@@ -119,9 +119,16 @@ The latest commit build is available at https://github.com/kiegroup/drools-ansib
 
 Use the `drools-ansible-rulebook-integration-runtime` HA uber-jar for drools_jpy (create a PR to drools_jpy).
 
+## Run CVE fix report
+
+Run CVE Fix Report tool between the last release tag and the new release tag to see which CVEs were fixed by dependency upgrades.
+```bash
+python3 .ci/cve-fix-report/cve_fix_report.py 2.0.2-beta1 2.0.3-beta1
+```
+
 ## 5. PNC Build
 
-Pass the tag to the PNC build. PNC performs the release build from the tagged source. This becomes the official EDA release.
+Pass the tag to the PNC build with the CVE fix report. PNC performs the release build from the tagged source. This becomes the official EDA release.
 
 Post-release tasks other than the non-beta tag can proceed in parallel with the PNC build.
 
