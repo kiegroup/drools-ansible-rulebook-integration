@@ -1,0 +1,9 @@
+=== Temporal once_within Load Test (HA-PG) ===
+File                               Events  Memory(bytes)  Time(ms)  Per-Event(KB)   MATCHING  BlobSize(B)
+---------------------------------------------------------------------------------------------------------
+once_within_100_events.json (HA-PG), 11539384, 1101
+once_within_100_events.json           100       11539384      1101          112.7         10            0
+once_within_500_events.json (HA-PG), 11426112, 5235
+once_within_500_events.json           500       11426112      5235           22.3         10            0
+once_within_1k_events.json (HA-PG), 11318424, 10670
+once_within_1k_events.json           1000       11318424     10670           11.1         10            0

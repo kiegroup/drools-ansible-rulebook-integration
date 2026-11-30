@@ -1,0 +1,96 @@
+=== 24kb_1k_events.json (noHA) ===
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutorFactory - Cancelled pseudo-clock job purge threshold set to 100 for drools-core
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory occupation threshold set to 90%
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory check event count threshold set to 64
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Exit above memory occupation threshold set to false
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.AbstractRulesEvaluator - Start automatic pseudo clock with a tick every 100 milliseconds
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** Start measuring execution time
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** End measuring execution time, duration = 210 ms
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - {"start":"2026-11-30T04:53:17.526635381Z","lastClockTime":"2026-11-30T04:53:17.735Z","clockAdvanceCount":2,"numberOfRules":1,"numberOfDisabledRules":0,"rulesTriggered":1000,"eventsProcessed":1000,"eventsMatched":1000,"eventsSuppressed":0,"permanentStorageCount":0,"permanentStorageSize":0,"asyncResponses":0,"bytesSentOnAsync":0,"sessionId":1,"ruleSetName":"24kb 1k events","lastRuleFired":"r1","lastRuleFiredAt":"2026-11-30T04:53:17.735Z","lastEventReceivedAt":"2026-11-30T04:53:17.735Z","baseLevelMemory":6515576,"peakMemory":38026168,"usedMemory":12375872,"maxAvailableMemory":1073741824}
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutor - Disposing session with id: 1; SessionStats{start='2026-11-30T04:53:17.526635381Z', end='2026-11-30T04:53:18.771646957Z', lastClockTime='2026-11-30T04:53:18.735Z', clockAdvanceCount=12, numberOfRules=1, numberOfDisabledRules=0, rulesTriggered=1000, eventsProcessed=1000, eventsMatched=1000, eventsSuppressed=0, permanentStorageCount=0, permanentStorageSize=0, asyncResponses=0, bytesSentOnAsync=0, sessionId=1, ruleSetName='24kb 1k events', lastRuleFired='r1', lastRuleFiredAt='2026-11-30T04:53:17.735Z', lastEventReceivedAt='2026-11-30T04:53:17.735Z', baseLevelMemory='6515576', usedMemory='6844984', peakMemory='38026168', maxAvailableMemory='1073741824'}
+24kb_1k_events.json, 6501176, 210
+
+=== 24kb_10k_events.json (noHA) ===
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutorFactory - Cancelled pseudo-clock job purge threshold set to 100 for drools-core
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory occupation threshold set to 90%
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory check event count threshold set to 64
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Exit above memory occupation threshold set to false
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.AbstractRulesEvaluator - Start automatic pseudo clock with a tick every 100 milliseconds
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** Start measuring execution time
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** End measuring execution time, duration = 854 ms
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - {"start":"2026-11-30T04:53:19.173165336Z","lastClockTime":"2026-11-30T04:53:19.982Z","clockAdvanceCount":8,"numberOfRules":1,"numberOfDisabledRules":0,"rulesTriggered":10000,"eventsProcessed":10000,"eventsMatched":10000,"eventsSuppressed":0,"permanentStorageCount":0,"permanentStorageSize":0,"asyncResponses":0,"bytesSentOnAsync":0,"sessionId":1,"ruleSetName":"24kb 10k events","lastRuleFired":"r1","lastRuleFiredAt":"2026-11-30T04:53:19.982Z","lastEventReceivedAt":"2026-11-30T04:53:19.982Z","baseLevelMemory":6515640,"peakMemory":331639936,"usedMemory":278189568,"maxAvailableMemory":1073741824}
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutor - Disposing session with id: 1; SessionStats{start='2026-11-30T04:53:19.173165336Z', end='2026-11-30T04:53:21.070873716Z', lastClockTime='2026-11-30T04:53:20.982Z', clockAdvanceCount=18, numberOfRules=1, numberOfDisabledRules=0, rulesTriggered=10000, eventsProcessed=10000, eventsMatched=10000, eventsSuppressed=0, permanentStorageCount=0, permanentStorageSize=0, asyncResponses=0, bytesSentOnAsync=0, sessionId=1, ruleSetName='24kb 10k events', lastRuleFired='r1', lastRuleFiredAt='2026-11-30T04:53:19.982Z', lastEventReceivedAt='2026-11-30T04:53:19.982Z', baseLevelMemory='6515640', usedMemory='6742312', peakMemory='331639936', maxAvailableMemory='1073741824'}
+24kb_10k_events.json, 6513296, 854
+
+=== 24kb_100k_events.json (noHA) ===
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutorFactory - Cancelled pseudo-clock job purge threshold set to 100 for drools-core
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory occupation threshold set to 90%
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory check event count threshold set to 64
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Exit above memory occupation threshold set to false
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.AbstractRulesEvaluator - Start automatic pseudo clock with a tick every 100 milliseconds
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** Start measuring execution time
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** End measuring execution time, duration = 4673 ms
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - {"start":"2026-11-30T04:53:21.428917729Z","lastClockTime":"2026-11-30T04:53:26.039Z","clockAdvanceCount":46,"numberOfRules":1,"numberOfDisabledRules":0,"rulesTriggered":100000,"eventsProcessed":100000,"eventsMatched":100000,"eventsSuppressed":0,"permanentStorageCount":0,"permanentStorageSize":0,"asyncResponses":0,"bytesSentOnAsync":0,"sessionId":1,"ruleSetName":"24kb 100k events","lastRuleFired":"r1","lastRuleFiredAt":"2026-11-30T04:53:26.039Z","lastEventReceivedAt":"2026-11-30T04:53:26.039Z","baseLevelMemory":6515680,"peakMemory":333546536,"usedMemory":137534816,"maxAvailableMemory":1073741824}
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutor - Disposing session with id: 1; SessionStats{start='2026-11-30T04:53:21.428917729Z', end='2026-11-30T04:53:27.143117849Z', lastClockTime='2026-11-30T04:53:27.039Z', clockAdvanceCount=56, numberOfRules=1, numberOfDisabledRules=0, rulesTriggered=100000, eventsProcessed=100000, eventsMatched=100000, eventsSuppressed=0, permanentStorageCount=0, permanentStorageSize=0, asyncResponses=0, bytesSentOnAsync=0, sessionId=1, ruleSetName='24kb 100k events', lastRuleFired='r1', lastRuleFiredAt='2026-11-30T04:53:26.039Z', lastEventReceivedAt='2026-11-30T04:53:26.039Z', baseLevelMemory='6515680', usedMemory='6824096', peakMemory='333546536', maxAvailableMemory='1073741824'}
+24kb_100k_events.json, 6530296, 4673
+
+=== 24kb_1m_events.json (noHA) ===
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutorFactory - Cancelled pseudo-clock job purge threshold set to 100 for drools-core
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory occupation threshold set to 90%
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory check event count threshold set to 64
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Exit above memory occupation threshold set to false
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.AbstractRulesEvaluator - Start automatic pseudo clock with a tick every 100 milliseconds
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** Start measuring execution time
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** End measuring execution time, duration = 46102 ms
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - {"start":"2026-11-30T04:53:27.606085460Z","lastClockTime":"2026-11-30T04:54:13.715Z","clockAdvanceCount":461,"numberOfRules":1,"numberOfDisabledRules":0,"rulesTriggered":1000000,"eventsProcessed":1000000,"eventsMatched":1000000,"eventsSuppressed":0,"permanentStorageCount":0,"permanentStorageSize":0,"asyncResponses":0,"bytesSentOnAsync":0,"sessionId":1,"ruleSetName":"24kb 1m events","lastRuleFired":"r1","lastRuleFiredAt":"2026-11-30T04:54:13.715Z","lastEventReceivedAt":"2026-11-30T04:54:13.715Z","baseLevelMemory":6484000,"peakMemory":341208808,"usedMemory":179709304,"maxAvailableMemory":1073741824}
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutor - Disposing session with id: 1; SessionStats{start='2026-11-30T04:53:27.606085460Z', end='2026-11-30T04:54:14.749952723Z', lastClockTime='2026-11-30T04:54:14.715Z', clockAdvanceCount=471, numberOfRules=1, numberOfDisabledRules=0, rulesTriggered=1000000, eventsProcessed=1000000, eventsMatched=1000000, eventsSuppressed=0, permanentStorageCount=0, permanentStorageSize=0, asyncResponses=0, bytesSentOnAsync=0, sessionId=1, ruleSetName='24kb 1m events', lastRuleFired='r1', lastRuleFiredAt='2026-11-30T04:54:13.715Z', lastEventReceivedAt='2026-11-30T04:54:13.715Z', baseLevelMemory='6484000', usedMemory='6839016', peakMemory='341208808', maxAvailableMemory='1073741824'}
+24kb_1m_events.json, 6546072, 46102
+
+=== 24kb_1k_events_unmatch.json (noHA) ===
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutorFactory - Cancelled pseudo-clock job purge threshold set to 100 for drools-core
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory occupation threshold set to 90%
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory check event count threshold set to 64
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Exit above memory occupation threshold set to false
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.AbstractRulesEvaluator - Start automatic pseudo clock with a tick every 100 milliseconds
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** Start measuring execution time
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** End measuring execution time, duration = 120 ms
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - {"start":"2026-11-30T04:54:15.123238792Z","lastClockTime":"2026-11-30T04:54:15.232Z","clockAdvanceCount":1,"numberOfRules":1,"numberOfDisabledRules":0,"rulesTriggered":0,"eventsProcessed":1000,"eventsMatched":0,"eventsSuppressed":1000,"permanentStorageCount":0,"permanentStorageSize":0,"asyncResponses":0,"bytesSentOnAsync":0,"sessionId":1,"ruleSetName":"24kb 1k events unmatch","lastRuleFired":"","lastEventReceivedAt":"2026-11-30T04:54:15.232Z","baseLevelMemory":6515768,"peakMemory":30260248,"usedMemory":30260248,"maxAvailableMemory":1073741824}
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutor - Disposing session with id: 1; SessionStats{start='2026-11-30T04:54:15.123238792Z', end='2026-11-30T04:54:16.286220295Z', lastClockTime='2026-11-30T04:54:16.232Z', clockAdvanceCount=11, numberOfRules=1, numberOfDisabledRules=0, rulesTriggered=0, eventsProcessed=1000, eventsMatched=0, eventsSuppressed=1000, permanentStorageCount=0, permanentStorageSize=0, asyncResponses=0, bytesSentOnAsync=0, sessionId=1, ruleSetName='24kb 1k events unmatch', lastRuleFired='', lastRuleFiredAt='null', lastEventReceivedAt='2026-11-30T04:54:15.232Z', baseLevelMemory='6515768', usedMemory='6682152', peakMemory='30216032', maxAvailableMemory='1073741824'}
+24kb_1k_events_unmatch.json, 6464584, 120
+
+=== 24kb_10k_events_unmatch.json (noHA) ===
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutorFactory - Cancelled pseudo-clock job purge threshold set to 100 for drools-core
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory occupation threshold set to 90%
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory check event count threshold set to 64
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Exit above memory occupation threshold set to false
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.AbstractRulesEvaluator - Start automatic pseudo clock with a tick every 100 milliseconds
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** Start measuring execution time
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** End measuring execution time, duration = 455 ms
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - {"start":"2026-11-30T04:54:16.633771022Z","lastClockTime":"2026-11-30T04:54:17.043Z","clockAdvanceCount":4,"numberOfRules":1,"numberOfDisabledRules":0,"rulesTriggered":0,"eventsProcessed":10000,"eventsMatched":0,"eventsSuppressed":10000,"permanentStorageCount":0,"permanentStorageSize":0,"asyncResponses":0,"bytesSentOnAsync":0,"sessionId":1,"ruleSetName":"24kb 10k events unmatch","lastRuleFired":"","lastEventReceivedAt":"2026-11-30T04:54:17.043Z","baseLevelMemory":6515832,"peakMemory":332647704,"usedMemory":82842992,"maxAvailableMemory":1073741824}
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutor - Disposing session with id: 1; SessionStats{start='2026-11-30T04:54:16.633771022Z', end='2026-11-30T04:54:18.132605189Z', lastClockTime='2026-11-30T04:54:18.043Z', clockAdvanceCount=14, numberOfRules=1, numberOfDisabledRules=0, rulesTriggered=0, eventsProcessed=10000, eventsMatched=0, eventsSuppressed=10000, permanentStorageCount=0, permanentStorageSize=0, asyncResponses=0, bytesSentOnAsync=0, sessionId=1, ruleSetName='24kb 10k events unmatch', lastRuleFired='', lastRuleFiredAt='null', lastEventReceivedAt='2026-11-30T04:54:17.043Z', baseLevelMemory='6515832', usedMemory='6759304', peakMemory='332647704', maxAvailableMemory='1073741824'}
+24kb_10k_events_unmatch.json, 6482440, 455
+
+=== 24kb_100k_events_unmatch.json (noHA) ===
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutorFactory - Cancelled pseudo-clock job purge threshold set to 100 for drools-core
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory occupation threshold set to 90%
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory check event count threshold set to 64
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Exit above memory occupation threshold set to false
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.AbstractRulesEvaluator - Start automatic pseudo clock with a tick every 100 milliseconds
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** Start measuring execution time
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** End measuring execution time, duration = 2027 ms
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - {"start":"2026-11-30T04:54:18.505477583Z","lastClockTime":"2026-11-30T04:54:20.514Z","clockAdvanceCount":20,"numberOfRules":1,"numberOfDisabledRules":0,"rulesTriggered":0,"eventsProcessed":100000,"eventsMatched":0,"eventsSuppressed":100000,"permanentStorageCount":0,"permanentStorageSize":0,"asyncResponses":0,"bytesSentOnAsync":0,"sessionId":1,"ruleSetName":"24kb 100k events unmatch","lastRuleFired":"","lastEventReceivedAt":"2026-11-30T04:54:20.514Z","baseLevelMemory":6515872,"peakMemory":333040064,"usedMemory":191946248,"maxAvailableMemory":1073741824}
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutor - Disposing session with id: 1; SessionStats{start='2026-11-30T04:54:18.505477583Z', end='2026-11-30T04:54:21.573663595Z', lastClockTime='2026-11-30T04:54:21.514Z', clockAdvanceCount=30, numberOfRules=1, numberOfDisabledRules=0, rulesTriggered=0, eventsProcessed=100000, eventsMatched=0, eventsSuppressed=100000, permanentStorageCount=0, permanentStorageSize=0, asyncResponses=0, bytesSentOnAsync=0, sessionId=1, ruleSetName='24kb 100k events unmatch', lastRuleFired='', lastRuleFiredAt='null', lastEventReceivedAt='2026-11-30T04:54:20.514Z', baseLevelMemory='6515872', usedMemory='6766728', peakMemory='333040064', maxAvailableMemory='1073741824'}
+24kb_100k_events_unmatch.json, 6493856, 2027
+
+=== 24kb_1m_events_unmatch.json (noHA) ===
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutorFactory - Cancelled pseudo-clock job purge threshold set to 100 for drools-core
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory occupation threshold set to 90%
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Memory check event count threshold set to 64
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.MemoryMonitorUtil - Exit above memory occupation threshold set to false
+[main] INFO org.drools.ansible.rulebook.integration.api.rulesengine.AbstractRulesEvaluator - Start automatic pseudo clock with a tick every 100 milliseconds
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** Start measuring execution time
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - *** End measuring execution time, duration = 18179 ms
+[main] INFO org.drools.ansible.rulebook.integration.loadtests.LoadRunner - {"start":"2026-11-30T04:54:21.934976074Z","lastClockTime":"2026-11-30T04:54:40.043Z","clockAdvanceCount":181,"numberOfRules":1,"numberOfDisabledRules":0,"rulesTriggered":0,"eventsProcessed":1000000,"eventsMatched":0,"eventsSuppressed":1000000,"permanentStorageCount":0,"permanentStorageSize":0,"asyncResponses":0,"bytesSentOnAsync":0,"sessionId":1,"ruleSetName":"24kb 1m events unmatch","lastRuleFired":"","lastEventReceivedAt":"2026-11-30T04:54:40.043Z","baseLevelMemory":6515864,"peakMemory":343020688,"usedMemory":299613696,"maxAvailableMemory":1073741824}
+[main] INFO org.drools.ansible.rulebook.integration.api.RulesExecutor - Disposing session with id: 1; SessionStats{start='2026-11-30T04:54:21.934976074Z', end='2026-11-30T04:54:41.149934273Z', lastClockTime='2026-11-30T04:54:41.143Z', clockAdvanceCount=192, numberOfRules=1, numberOfDisabledRules=0, rulesTriggered=0, eventsProcessed=1000000, eventsMatched=0, eventsSuppressed=1000000, permanentStorageCount=0, permanentStorageSize=0, asyncResponses=0, bytesSentOnAsync=0, sessionId=1, ruleSetName='24kb 1m events unmatch', lastRuleFired='', lastRuleFiredAt='null', lastEventReceivedAt='2026-11-30T04:54:40.043Z', baseLevelMemory='6515864', usedMemory='6850016', peakMemory='343020688', maxAvailableMemory='1073741824'}
+24kb_1m_events_unmatch.json, 6556648, 18179
+

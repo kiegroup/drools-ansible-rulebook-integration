@@ -1,0 +1,19 @@
+=== Failover Recovery Load Test (HA-PG) ===
+File                               Phase           Memory(bytes)  Time(ms)
+---------------------------------------------------------------------------
+retention_100_events.json          Load(PG)             13315304      1173
+retention_100_events.json (HA-PG) (failover-recovery), 13299840, 172
+retention_100_events.json          Recovery(PG)         13299840       172
+retention_500_events.json          Load(PG)             34519744      5917
+retention_500_events.json (HA-PG) (failover-recovery), 34293808, 444
+retention_500_events.json          Recovery(PG)         34293808       444
+retention_1k_events.json           Load(PG)             60613808     13910
+retention_1k_events.json (HA-PG) (failover-recovery), 60389688, 676
+retention_1k_events.json           Recovery(PG)         60389688       676
+
+=== Recovery Ratio ===
+Size     Load(ms)   Recovery(ms)    Ratio
+------------------------------------------
+100          1173            172    14.7%
+500          5917            444     7.5%
+1k          13910            676     4.9%

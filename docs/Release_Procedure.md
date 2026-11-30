@@ -14,7 +14,7 @@ Release procedure for drools-ansible-rulebook-integration.
 | Branch | Version Example | Corresponding Drools Branch |
 |--------|----------------|----------------------------|
 | `2.0.x` | 2.0.3-SNAPSHOT | `9.106.x-prod` |
-| `1.0.x` | 1.0.12-SNAPSHOT | `9.103.x-prod-ansible` |
+| `1.0.x` | 1.0.12-SNAPSHOT | `9.106.x-prod` |
 
 ## Prerequisites
 
@@ -55,6 +55,13 @@ If the dependent Drools branch has changed, update both:
 - `Jenkinsfile.prod.nightly` (2.0.x)
 
 (e.g. 694ff870, 8301fee2, 93778d80)
+
+### Check post-release tasks
+
+Double-check if the post-release tasks have been done on the branch. If not, do it now.
+
+- It's fine to miss forward-porting to main
+- It's possible that Non-beta tags have not been created for previous releases, because the official release might be later than this versin update. It's okay to ignore.
 
 ## 2. Build and Test
 
@@ -133,7 +140,7 @@ Alternatively, skip the version entirely and advance to the next patch (e.g. 2.0
 
 ### Create non-beta tag
 
-Create a final release tag on the same commit as the beta tag used for the release (e.g. 2.0.3-beta1). This must wait until the PNC build succeeds.
+Create a final release tag on the same commit as the beta tag used for the release (e.g. 2.0.3-beta1). This must wait until the official release.
 
 ```bash
 git tag 2.0.3 2.0.3-beta1
