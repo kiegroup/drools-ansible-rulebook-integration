@@ -41,7 +41,7 @@
     <version.org.slf4j>2.0.20</version.org.slf4j>
     <version.commons-codec>1.23.0</version.commons-codec>
     <version.org.antlr>3.5.3</version.org.antlr>
-    <version.org.eclipse.jdt>3.46.100</version.org.eclipse.jdt>
+    <version.org.eclipse.jdt>3.47.0</version.org.eclipse.jdt>
   </properties>
 
   <repositories>
