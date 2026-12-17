@@ -29,4 +29,4 @@ See [`Development_Notes.md`](Development_Notes.md) for details.
 
 ## Release
 
-See 2.0.x branch `docs/Release_Procedure.md` for release procedure.
+See [`docs/Release_Procedure_1.0.x.md`](docs/Release_Procedure_1.0.x.md) for release procedure.
