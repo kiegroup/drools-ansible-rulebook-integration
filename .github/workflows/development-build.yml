@@ -4,6 +4,15 @@ on:
   push:
     branches:
       - "main"
+    paths-ignore:
+      - 'LICENSE'
+      - '**/.gitignore'
+      - '**.md'
+      - '**.adoc'
+      - '*.txt'
+      - 'docsimg/**'
+      - '.ci/jenkins/**'
+      - '.github/dependabot.yml'
 
 jobs:
   build:

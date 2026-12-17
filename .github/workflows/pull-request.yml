@@ -11,6 +11,7 @@ on:
       - '*.txt'
       - 'docsimg/**'
       - '.ci/jenkins/**'
+      - '.github/dependabot.yml'
 
 jobs:
   drools-ansible:
