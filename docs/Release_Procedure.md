@@ -159,7 +159,7 @@ git push upstream 2.0.3
 
 After the beta tag is pushed, update to the next SNAPSHOT version and `DROOLS_VERSION`. This can proceed without waiting for PNC.
 
-Create a branch for the post-release changes and submit as a PR:
+Create a branch for the post-release changes and submit as a PR　against upstream `2.0.x`:
 
 ```bash
 git checkout -b bump-to-2.0.4 2.0.x
@@ -206,7 +206,7 @@ All 15 pom.xml files are affected:
 
 ### Update migration test JARs
 
-As part of the version bump, add the previous version's HA uber-jar to `versioned-jar/` so migration tests cover it from the next release onward.
+As part of the version bump (so the same PR), add the previous version's HA uber-jar to `versioned-jar/` so migration tests cover it from the next release onward.
 
 Check out the beta tag into a separate directory, build it, and copy the HA uber-jar:
 
